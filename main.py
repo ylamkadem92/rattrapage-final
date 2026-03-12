@@ -1,12 +1,16 @@
+# Fonction pour additionner
 def addition(a, b):
     return a + b
 
+# Fonction pour soustraire
 def soustraction(a, b):
     return a - b
 
+# Fonction pour multiplier
 def multiplication(a, b):
     return a * b
 
+# Fonction pour diviser sans crash
 def division(a, b):
     if b == 0:
         return "Erreur"
