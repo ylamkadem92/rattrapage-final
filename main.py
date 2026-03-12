@@ -7,6 +7,6 @@ def division(a, b):
     return a / b
 
 def afficher_menu():
-    print("--- Menu Cacluler ---")
+    print("--- Menu Calculer ---")
     print("1. Calculs")
     print("2. Quitter")
