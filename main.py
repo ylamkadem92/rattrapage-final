@@ -1,12 +1,13 @@
+#Fonction pour additionner
 def addition(a, b):
     return a + b
-
+#Fonction pour soustraire
 def soustraction(a, b):
     return a - b
-
+#Fonction pour multiplier
 def multiplication(a, b):
     return a * b
-
+#Fonction pour diviser
 def division(a, b):
     if b == 0:
         return "Erreur : division par 0"
@@ -20,7 +21,7 @@ def afficher_menu():
     print("4. Division")
     print("5. Quitter")
 
-# C'est ici que le programme s'active vraiment
+
 if __name__ == "__main__":
     while True:
         afficher_menu()
