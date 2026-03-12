@@ -3,4 +3,5 @@ def afficher_menu():
     print("1. Addition")
     print("2. Quitter")
 
-afficher_menu()
+choix = input("Votre choix : ")
+print(f"Vous avez choisi {choix}")
